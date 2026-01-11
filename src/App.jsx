@@ -1,33 +1,33 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { Default } from './useBoolean2/useDefault'
+import { EffectOnce } from './useBoolean2/useEffectOnce'
+import { Previous } from './useBoolean2/usePrevious'
+import { Toggle } from './useBoolean2/useToggle'
+import { BreakPoint } from './useBoolean2/useBreakpoint'
+import { ClickOutside } from './useBoolean2/useClickOutside'
+import { EventListener } from './useBoolean2/useEventListener'
+import { KeyPress } from './useBoolean2/useKeyPress'
+import { MapComponent } from './useBoolean2/useMap'
+import { Object } from './useBoolean2/useObject'
+import { Step } from './useBoolean2/useStep'
+import { Throttle } from './useBoolean2/useTrotle'
+import { Boolean } from './useBoolean2/useBoolean'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+      {/* <Boolean /> */}
+      {/* <Default /> */}
+      {/* <EffectOnce /> */}
+      {/* <Previous /> */}
+      {/* <Toggle /> */}
+      {/* <BreakPoint /> */}
+      {/* <ClickOutside /> */}
+      {/* <EventListener /> */}
+      {/* <KeyPress /> */}
+      {/* < MapComponent /> */}
+      {/* <Object /> */}
+      {/* <Step /> */}
+      {/* <Throttle /> */}
     </>
   )
 }
